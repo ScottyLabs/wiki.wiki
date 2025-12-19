@@ -4,7 +4,7 @@ Welcome to the ScottyLabs wiki! This serves as an exhaustive list of all availab
 
 ScottyLabs's [Google Drive](https://drive.google.com/drive/folders/0AGTPPYnbmAAzUk9PVA) is used for storing and sharing files like meeting notes, project documents, events planning, etc.
 
-See [Google DriveREADME](https://docs.google.com/document/d/1nB3qKzbOm2zlJboR3wlBX1m1CM2jsGnxZVe0KmKnBpA/edit?tab=t.0#heading=h.xrnok7ys3q25) for more information, including permissions.
+See [Google Drive README](https://docs.google.com/document/d/1nB3qKzbOm2zlJboR3wlBX1m1CM2jsGnxZVe0KmKnBpA/edit?tab=t.0#heading=h.xrnok7ys3q25) for more information, including permissions.
 
 ## GitHub
 
