@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the ScottyLabs wiki! This serves as an exhaustive list of all available resources for ScottyLabs members. If you are interested in what ScottyLabs is about, check out our [website](https://scottylabs.org/).
 
 ## Google Drive
