@@ -1,0 +1,1 @@
+https://github.com/ScottyLabs/governance?tab=readme-ov-file#adding-a-new-contributor
