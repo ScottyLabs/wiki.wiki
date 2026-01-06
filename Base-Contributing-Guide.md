@@ -28,10 +28,10 @@ that are already assigned to someone.
 
 If you don’t see something that interests you, feel free to open a new issue with your idea.
 
-Note that a new contributor won't be assigned to the issue until their PR is merged.
+*Note that a new contributor won't be assigned to the issue until their PR is merged.
 This helps keep issues open for others who might also want to work on them, but
 we will try to not assign the same issue to multiple contributors over a short
-period of time.
+period of time.*
 
 ### Request Permission
 
