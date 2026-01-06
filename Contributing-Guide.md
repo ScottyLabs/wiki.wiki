@@ -1,0 +1,18 @@
+## Did you find a bug?
+
+- **Do not open up a GitHub issue if the bug is a security vulnerability**,
+  and instead send an email to [ops@scottylabs.org](mailto:ops@scottylabs.org).
+
+- **Ensure the bug was not already reported** by searching on GitHub under Issues.
+
+- If you're unable to find an open issue addressing the problem,
+  open a new one. Be sure to include a **title and clear description**
+  and as much relevant information as possible.
+
+## Do you have an idea for a new feature?
+
+- **Ensure the feature was not already proposed** by searching on GitHub under Issues.
+
+- If you're unable to find an open issue addressing the problem,
+  open a new one. Be sure to include a **title and description**
+  of the feature you want to add.
