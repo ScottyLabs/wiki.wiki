@@ -1,9 +1,11 @@
 ## Mermaid
 
-Recommended. Example:
+https://www.mermaidchart.com/play. Useful for very structured diagrams.
 
-![Example Diagram](diagrams/example.png)
-*You can regenerate the diagram by pasting the [code](./diagrams/example.mermaid) into [Mermaid](https://www.mermaidchart.com/play).*
+Examples: 
+- [CMU Maps Database Conceptual Model](https://github.com/ScottyLabs/cmumaps/wiki/Database-Conceptual-Model)
+
+- [Event Scraper System Design](https://github.com/ScottyLabs/event-scraper?tab=readme-ov-file#system-design)
 
 ## Excalidraw
 
