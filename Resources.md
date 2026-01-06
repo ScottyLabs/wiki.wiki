@@ -14,7 +14,7 @@ Each project has its own repository and might have a wiki page that serves as th
 
 ## Notion
 
-[Notion Wiki](https://www.notion.so/wiki-scottylabs) serves as the internal documentation tool. Accessible only to ScottyLabs leadership.
+[Notion Wiki](https://www.notion.so/wiki-scottylabs/Wiki-22496192554c80939578d18e876b8abc) serves as the internal documentation tool. Accessible only to ScottyLabs leadership.
 
 ## Slack
 
