@@ -10,8 +10,12 @@ Examples:
 
 ## Excalidraw
 
-https://excalidraw.com/. Useful when you need more flexibility. 
+https://excalidraw.com. Useful when you need more flexibility. 
 
 Examples: 
 
 - [CMU Maps Data Flow](https://github.com/ScottyLabs/cmumaps/wiki/Data-Flow)
+
+## Figma
+
+https://figma.com/. Useful for low-fidelity and hi-fidelity UI designs.
