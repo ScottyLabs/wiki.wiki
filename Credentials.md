@@ -17,7 +17,7 @@ Use [VaultWarden](https://vault.scottylabs.org/#/vault?organizationId=3ef62a20-2
 
 ### Permission
 
-**Owner**: [[ops+vault@scottylabs.org](mailto:ops+vault@scottylabs.org)](mailto:ops+vault@scottylabs.org)
+**Owner**: [ops+vault@scottylabs.org](mailto:ops+vault@scottylabs.org)
 
 **Admin**: Exec + Head of DevOps
 
