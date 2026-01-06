@@ -16,3 +16,7 @@
 - If you're unable to find an open issue addressing the problem,
   open a new one. Be sure to include a **title and description**
   of the feature you want to add.
+
+## **Acknowledgments**
+
+This document was adapted from the [Ruby on Rails contributing guide](https://github.com/rails/rails/blob/main/CONTRIBUTING.md).
