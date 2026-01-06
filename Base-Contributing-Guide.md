@@ -17,12 +17,54 @@
   open a new one. Be sure to include a **title and description**
   of the feature you want to add.
 
+## Do you want to contribute to the codebase?
+
+### Find an Issue
+
+Start by looking through the open issues to find something you are interested in working on. Please avoid picking issues
+that are already assigned to someone.
+
+- Look for issues labeled **good first issue**. These are great entry points for new contributors.
+
+If you don’t see something that interests you, feel free to open a new issue with your idea.
+
+Note that a new contributor won't be assigned to the issue until their PR is merged.
+This helps keep issues open for others who might also want to work on them, but
+we will try to not assign the same issue to multiple contributors over a short
+period of time.
+
+### Request Permission
+
+Follow the instructions in [Governance](https://github.com/ScottyLabs/governance)
+to add yourself as a [contributor](https://github.com/ScottyLabs/governance/blob/main/docs/contributors.md)
+and join the corresponding team as an applicant to obtain the necessary permissions.
+
+When opening your Governance PR, make sure to
+[link the corresponding issue](<https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/>)
+that you will be working on.
+
+### Setup and Develop
+
+This process is very team dependent, so please refer to the guides in the corresponding repository.
+
+### Submit a Pull Request and Credited as a Contributor
+
+See <https://github.com/ScottyLabs/wiki/wiki/PR-Process>.
+
 ## Do you have questions?
 
 Ask any question in the [ScottyLabs Slack](https://github.com/ScottyLabs/wiki/wiki/Communication)
 by messaging in the corresponding channel or DMing any maintainer of the project.
 You can find information about the Slack channels and maintainers of a project
 in [Governance](https://github.com/ScottyLabs/governance/blob/main/teams).
+
+## Join Us! 🎉
+
+We encourage you to get involved and join the team!
+
+Thanks! ❤️
+
+ScottyLabs Team
 
 ## **Acknowledgments**
 
