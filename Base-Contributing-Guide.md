@@ -21,7 +21,7 @@
 
 Ask any question in the [ScottyLabs Slack](https://github.com/ScottyLabs/wiki/wiki/Communication)
 by messaging in the corresponding channel or DMing any maintainer of the project.
-You can find information about the Slack channels and maintainers of the project
+You can find information about the Slack channels and maintainers of a project
 in [Governance](https://github.com/ScottyLabs/governance/blob/main/teams).
 
 ## **Acknowledgments**
