@@ -18,4 +18,4 @@ Examples:
 
 ## Figma
 
-https://figma.com/. Useful for low-fidelity and hi-fidelity UI designs.
+https://figma.com. Useful for low-fidelity and hi-fidelity UI designs.
