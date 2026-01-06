@@ -9,4 +9,4 @@ Recommended. Example:
 
 Useful when you need more flexibility. 
 
-*Example coming soon*.
+*Example coming soon...*
