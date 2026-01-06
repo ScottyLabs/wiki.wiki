@@ -1,4 +1,4 @@
 <figure>
-  <img src="diagrams/example.png" alt="Example Diagram" style="width:100%;"/>
-  <figcaption>This is my caption text.</figcaption>
+  <img src="diagrams/example.png" alt="Example Diagram" />
+  <figcaption>What is going on?</figcaption>
 </figure>
