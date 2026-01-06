@@ -1,7 +1,8 @@
 Example:
 
 <figure>
-  <img src="diagrams/example.png" alt="Example Diagram" />
-  <figcaption>Use code from [diagrams/example.mermaid](./diagrams/example.mermaid) to generate the diagram in 
-[Mermaid](https://www.mermaidchart.com/play).</figcaption>
+  <img src="diagrams/example.png" alt="Example Diagram" style="width:100%;"/>
+  <figcaption>Use code from
+  <a href="diagrams/example.mermaid">diagrams/example.mermaid</a>
+  to generate the diagram in <a href="https://www.mermaidchart.com/play">Mermaid</a>.</figcaption>
 </figure>
