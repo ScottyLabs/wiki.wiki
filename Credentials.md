@@ -1,6 +1,17 @@
-# VaultWarden
+## VaultWarden
 
 Use [VaultWarden](https://vault.scottylabs.org/#/vault?organizationId=3ef62a20-29b9-4a0f-a745-50a8e6dc13ea) for storing login credentials  that need to be accessed by leadership.
+
+## UI Login
+ 
+You can login to the [vault](https://secrets.scottylabs.org/ui/vault/auth?with=oidc)
+by pressing the "Sign in with OIDC Provider" button with Method "oidc". Press "ScottyLabs" listed under "Secrets Engines" and navigate to the file you have permissions to access in your team's folder to view the secrets.
+
+## CLI 
+
+Script example: https://github.com/ScottyLabs/cmumaps/blob/main/scripts/vault-pull.sh. (Note: replace with ScottyStack script when it is ready)
+
+Replace tedious copy and pasting with a single CLI command!
 
 ### Permission
 
