@@ -23,12 +23,6 @@ Use [VaultWarden](https://vault.scottylabs.org/#/vault?organizationId=3ef62a20-2
 
 **User**: Leadership
 
-### Root
-
-Navigate to http://vault.scottylabs.org/admin and use the admin token from Railway. 
-
-In the Users tab, click on the organization to set permission. (I know it is not intuitive… 💀)
-
 ## Bitwarden
 
 Use [BitWarden](https://vault.bitwarden.com/) for storing login credentials that will only be accessed by the Director of ScottyLabs, Director of Technology, and the Head of DevOps.
