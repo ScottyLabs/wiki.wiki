@@ -7,6 +7,6 @@ Recommended. Example:
 
 ## Excalidraw
 
-Useful when you need more flexibility. 
+https://excalidraw.com/. Useful when you need more flexibility. 
 
 *Example coming soon...*
