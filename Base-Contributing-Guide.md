@@ -17,6 +17,13 @@
   open a new one. Be sure to include a **title and description**
   of the feature you want to add.
 
+## Do you have questions?
+
+Ask any question in the [ScottyLabs Slack](https://github.com/ScottyLabs/wiki/wiki/Communication)
+by messaging in the corresponding channel or DMing any maintainer of the project.
+You can find information about the Slack channels and maintainers of the project
+in [Governance](https://github.com/ScottyLabs/governance/blob/main/teams).
+
 ## **Acknowledgments**
 
 This document was adapted from the [Ruby on Rails contributing guide](https://github.com/rails/rails/blob/main/CONTRIBUTING.md).
