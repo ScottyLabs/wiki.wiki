@@ -7,9 +7,13 @@ by pressing the "Sign in with OIDC Provider" button with Method "oidc". Press "S
 
 ### CLI 
 
-Script example: https://github.com/ScottyLabs/cmumaps/blob/main/scripts/vault-pull.sh. (Note: replace with ScottyStack script when it is ready)
+Script example: https://github.com/ScottyLabs/cmumaps/blob/main/scripts/secrets/pull.sh. (Note: replace with ScottyStack script when it is ready)
 
 Replace tedious copy and pasting with a single CLI command!
+
+### Secret Metadata
+
+Use it to document where the secret come from. One url for each needed secret.  
 
 ## VaultWarden
 
