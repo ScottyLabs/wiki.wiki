@@ -1,0 +1,3 @@
+## Slack Apps
+
+Anyone can create Slack Apps! But you must write a description and add a link to the app configuration page for it to not be removed randomly one day...
