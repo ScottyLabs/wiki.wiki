@@ -13,7 +13,7 @@ Set up by running the following command at the root of your project to add the
 [secrets sync scripts repo](https://github.com/ScottyLabs/secrets-sync-scripts)
 as a [git submodule](https://git-scm.com/docs/git-submodule).
 
-```
+```git
 git submodule add git@github.com:ScottyLabs/secrets-sync-scripts.git scripts/secrets
 ```
 
