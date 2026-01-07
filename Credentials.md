@@ -7,7 +7,7 @@ by pressing the "Sign in with OIDC Provider" button with Method "oidc". Press "S
 
 ### CLI 
 
-Set up with the [sss-installer](https://github.com/ScottyLabs/sss-installer) 
+Set up using the [sss-installer](https://github.com/ScottyLabs/sss-installer) 
 and replace tedious secrets copy and pasting with a single CLI command!
 
 ### Secret Metadata
