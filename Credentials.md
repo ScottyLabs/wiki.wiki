@@ -7,9 +7,8 @@ by pressing the "Sign in with OIDC Provider" button with Method "oidc". Press "S
 
 ### CLI 
 
-Script example: https://github.com/ScottyLabs/cmumaps/blob/main/scripts/secrets/pull.sh. (Note: replace with ScottyStack script when it is ready)
-
-Replace tedious copy and pasting with a single CLI command!
+Set up with the [sss-installer](https://github.com/ScottyLabs/sss-installer) 
+and replace tedious secrets copy and pasting with a single CLI command!
 
 ### Secret Metadata
 
