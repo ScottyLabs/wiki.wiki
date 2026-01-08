@@ -6,7 +6,11 @@ Make a PR in Governance with a video demo? Will be formally documented after CMU
 
 **Reasons include but not limited to:**
 
+### Access to Internal Notion Documentation
+
 ### Services Tech Lead will have access to
+
+Internal documentation for these services: https://www.notion.so/wiki-scottylabs/Services-2d496192554c801b85c1ee7ecb73a96c
 
 - Apple Developer
 
