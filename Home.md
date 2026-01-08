@@ -4,5 +4,4 @@ For a less technical introduction to ScottyLabs, you should check out the [Scott
 ## Do you have any questions?
 
 Join and ask on [Slack](https://github.com/ScottyLabs/wiki/wiki/Communication)!
-
-*There is a Slack bot coming soon that will RAG on this Wiki and answer your answers too*
+There is also a Slack Bot (@bark) who can answer your questions!
