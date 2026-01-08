@@ -18,7 +18,9 @@ Each project has its own repository and might have a wiki page that serves as th
 
 ## Slack
 
-[ScottyLabs Slack](https://scottylabs.slack.com/) is the primary communication platform. [Internal documentation link](https://www.notion.so/wiki-scottylabs/Slack-2e196192554c802fb90efad9e3efd774).
+[ScottyLabs Slack](https://scottylabs.slack.com/) is the primary communication platform. 
+
+[Internal documentation link](https://www.notion.so/wiki-scottylabs/Slack-2e196192554c802fb90efad9e3efd774).
 
 ### Slack Apps
 
