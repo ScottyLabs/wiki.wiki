@@ -1,6 +1,6 @@
 ## Mermaid
 
-https://www.mermaidchart.com/play. Useful for very structured diagrams.
+https://www.mermaidchart.com/play. Useful for very structured diagrams, such as database conceptual models.
 
 Examples: 
 
