@@ -28,11 +28,11 @@ Anyone can create Slack Apps! But you would need to request to have it installed
 
 Every internal Slack app must satisfy the following requirements:
 
-- A short description on what it is.
+- Has a short description on what it is.
 
-- The long description must include the DRI (directly responsible individual) and a GitHub repo if applicable. 
+- Has a long description including the DRI (directly responsible individual) and a GitHub repo if applicable. 
 
-- Must be shared with the ScottyLabs Admin member.
+- Shared with the ScottyLabs Admin member.
 
 ## Discord
 
