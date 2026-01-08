@@ -18,8 +18,20 @@ Each project has its own repository and might have a wiki page that serves as th
 
 ## Slack
 
-[ScottyLabs Slack](https://scottylabs.slack.com/) is the primary communication platform.
+[ScottyLabs Slack](https://scottylabs.slack.com/) is the primary communication platform. [Internal documentation link](https://www.notion.so/wiki-scottylabs/Slack-2e196192554c802fb90efad9e3efd774).
+
+### Slack Apps
+
+Anyone can create Slack Apps! But the Slack app must satisfy the following requirements for you to request it to be installed to the ScottyLabs Slack. 
+
+- A short description on what it is.
+
+- The long description must include the DRI (directly responsible individual) and a GitHub repo if applicable. 
+
+- Must be shared with the ScottyLabs Admin member.
 
 ## Discord
 
 We also have a Discord server for Discord lovers, mainly limited to discussion in the tech committee.
+
+[Internal documentation link](https://www.notion.so/wiki-scottylabs/Discord-2e296192554c8055b555fb5392bd5a39).
