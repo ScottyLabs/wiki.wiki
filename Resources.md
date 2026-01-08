@@ -24,7 +24,9 @@ Each project has its own repository and might have a wiki page that serves as th
 
 ### Slack Apps
 
-Anyone can create Slack Apps! But the Slack app must satisfy the following requirements for you to request it to be installed to the ScottyLabs Slack. 
+Anyone can create Slack Apps! But you would need to request to have it installed to the ScottyLabs Slack. 
+
+Every internal Slack app must satisfy the following requirements:
 
 - A short description on what it is.
 
