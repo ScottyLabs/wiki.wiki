@@ -1,4 +1,4 @@
-Here is an exhaustive list of all available resources for ScottyLabs members.
+Here is a comprehensive list of available resources for ScottyLabs members.
 
 ## Google Drive
 
