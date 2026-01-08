@@ -30,7 +30,7 @@ Every internal Slack app must satisfy the following requirements:
 
 - Has a short description on what it is.
 
-- Has a long description including the DRI (directly responsible individual) and a GitHub repo if applicable. 
+- Has a long description including the DRI (directly responsible individual) and relevant information on how it was set up.
 
 - Shared with the ScottyLabs Admin member.
 
