@@ -14,7 +14,7 @@ https://excalidraw.com. Useful when collaborating and when you need more flexibi
 
 Examples: 
 
-- [CMU Maps Data Flow](https://github.com/ScottyLabs/cmumaps/wiki/Data-Flow)
+- [CMU Maps Data Flow Archive](https://raw.githubusercontent.com/wiki/ScottyLabs/cmumaps/excalidraws/10-28-2025.png)
 
 ## Figma
 
