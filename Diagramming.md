@@ -4,7 +4,7 @@ https://www.mermaidchart.com/play. Useful for very structured diagrams, such as 
 
 Examples: 
 
-- [CMU Maps Database Model](https://github.com/ScottyLabs/cmumaps/wiki/Database-Model)
+- [CMU Maps Database Model](https://github.com/ScottyLabs/cmumaps/wiki/Data-Storage#database-model)
 
 - [Event Scraper System Design](https://github.com/ScottyLabs/event-scraper?tab=readme-ov-file#system-design)
 
