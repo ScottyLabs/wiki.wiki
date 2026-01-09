@@ -6,6 +6,8 @@ Examples:
 
 - [CMU Maps Database Model](https://github.com/ScottyLabs/cmumaps/wiki/Database-Model)
 
+- [CMU Maps Dataflow](https://github.com/ScottyLabs/cmumaps/wiki/Data-Flow)
+
 - [Event Scraper System Design](https://github.com/ScottyLabs/event-scraper?tab=readme-ov-file#system-design)
 
 ## Excalidraw
