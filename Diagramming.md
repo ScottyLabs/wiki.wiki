@@ -16,11 +16,6 @@ Examples:
 
 - [CMU Maps Dataflow](https://github.com/ScottyLabs/cmumaps/wiki/Data-Flow)
 
-
-Examples: 
-
-- [CMU Maps Data Flow Archive](https://raw.githubusercontent.com/wiki/ScottyLabs/cmumaps/excalidraws/10-28-2025.png) and its [json file](https://raw.githubusercontent.com/wiki/ScottyLabs/cmumaps/excalidraws/10-28-2025.json)
-
 ## Figma
 
 https://figma.com. Useful for low-fidelity and hi-fidelity UI designs.
