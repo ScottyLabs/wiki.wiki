@@ -10,7 +10,7 @@ Examples:
 
 ## Excalidraw
 
-https://excalidraw.com. Useful when you need more flexibility. 
+https://excalidraw.com. Useful when collaborating and when you need more flexibility. 
 
 Examples: 
 
