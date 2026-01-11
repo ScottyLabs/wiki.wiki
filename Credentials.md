@@ -38,6 +38,6 @@ Use [VaultWarden](https://vault.scottylabs.org/#/vault?organizationId=3ef62a20-2
 
 ## Bitwarden
 
-Use [BitWarden](https://vault.bitwarden.com/) for storing login credentials that will only be accessed by the Director of ScottyLabs, Director of Technology, and the Head of DevOps.
+Use [BitWarden](https://vault.bitwarden.com/) for storing login credentials that will only be accessed the [Tech Leadership Maintainers](https://github.com/ScottyLabs/governance/blob/main/teams/leadership.toml).
 
 The passwords to Bitwarden is meant to be stored locally in these individuals’ own password manager and may not be updated without updating all relevant people.
