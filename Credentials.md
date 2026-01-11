@@ -3,7 +3,7 @@
 ### UI Login
  
 You can login to the [vault](https://secrets.scottylabs.org/ui/vault/auth?with=oidc)
-by pressing the "Sign in with OIDC Provider" button with Method "oidc". Press "ScottyLabs" listed under "Secrets Engines" and navigate to the file you have permissions to access in your team's folder to view the secrets. If you see the following error, it means that you are not in any ScottyLabs Vault group, so you are not able to log into the vault.
+by pressing the "Sign in with OIDC Provider" button with Method "oidc". Press "ScottyLabs" listed under "Secrets Engines" and navigate to the file you have permissions to access in your team's folder to view the secrets. If you see the following error, it means that you are not in any ScottyLabs [Vault group](https://github.com/ScottyLabs/governance/blob/main/__meta/synchronizer/README.md#hashicorp-vault), so you are not able to log into the vault.
 
 <img width="459" height="94" alt="image" src="https://github.com/user-attachments/assets/282552b5-9f67-44ff-910d-e53c88495c06" />
 
