@@ -32,6 +32,8 @@ Reasons include but not limited to:
 
   - Railway
 
+  - Sentry
+
   - Sevalla
 
   - Slack
