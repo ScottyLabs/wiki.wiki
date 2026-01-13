@@ -8,36 +8,34 @@ Reasons include but not limited to:
 
 - Access to [our internal documentation on Notion](https://www.notion.so/wiki-scottylabs/Wiki-22496192554c80939578d18e876b8abc)
 
-### Services Tech Lead will have access to
+- Access to [our services](https://www.notion.so/wiki-scottylabs/Services-2d496192554c801b85c1ee7ecb73a96c), including:
 
-[Internal documentation](https://www.notion.so/wiki-scottylabs/Services-2d496192554c801b85c1ee7ecb73a96c) for these services.
+  - Apple Developer
 
-- Apple Developer
+  - Clerk
 
-- Clerk
+  - Cloudflare
 
-- Cloudflare
+  - Mailgun
 
-- Mailgun
+  - Mailman
 
-- Mailman
+  - MinIO
 
-- MinIO
+  - MongoDB
 
-- MongoDB
+  - OpenRouter
 
-- OpenRouter
-
-- PostHog
+  - PostHog
  
-- Ops Email
+  - Ops Email
 
-- Railway
+  - Railway
 
-- Sevalla
+  - Sevalla
 
-- Slack
+  - Slack
 
-- Vercel
+  - Vercel
 
-- Zapier
+  - Zapier
