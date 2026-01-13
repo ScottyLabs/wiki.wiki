@@ -4,7 +4,7 @@ Make a PR in Governance with a video demo? Will be formally documented after CMU
 
 ## Why should you move to Tech?
 
-**Reasons include but not limited to:**
+Reasons include but not limited to:
 
 ### Access to Internal Notion Documentation
 
