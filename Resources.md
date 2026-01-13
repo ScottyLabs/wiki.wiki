@@ -39,3 +39,7 @@ Every internal Slack app must satisfy the following requirements:
 We also have a Discord server for Discord lovers, mainly limited to discussion in the tech committee.
 
 [Internal documentation link](https://www.notion.so/wiki-scottylabs/Discord-2e296192554c8055b555fb5392bd5a39).
+
+## Tech Stack Wiki
+
+https://github.com/ScottyLabs/ScottyStack/wiki
