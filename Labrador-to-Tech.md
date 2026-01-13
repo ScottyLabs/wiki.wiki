@@ -6,7 +6,7 @@ Make a PR in Governance with a video demo? Will be formally documented after CMU
 
 Reasons include but not limited to:
 
-### Access to Internal Notion Documentation
+- Access to [our internal documentation on Notion](https://www.notion.so/wiki-scottylabs/Wiki-22496192554c80939578d18e876b8abc)
 
 ### Services Tech Lead will have access to
 
