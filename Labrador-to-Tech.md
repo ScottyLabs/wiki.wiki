@@ -3,7 +3,7 @@
 New projects starts in **Labrador** and move to **Tech** after they are deployed. 
 The Tech team typically requires more experience, as you will be working with an existing codebase.
 
-## Process of Moving from Labrador to Tech
+## Process of moving from Labrador to Tech
 
 Make a PR in Governance with a video demo? Will be formally documented after CMU Study launches in Spring 2026.
 
