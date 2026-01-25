@@ -11,6 +11,8 @@ Make a PR in Governance with a video demo? Will be formally documented after CMU
 
 Reasons include but not limited to:
 
+- Domain name (e.g: cmumaps.com, cmucal.com, cmustudy.com)
+
 - Access to [our internal documentation on Notion](https://www.notion.so/wiki-scottylabs/Wiki-22496192554c80939578d18e876b8abc)
 
 - Access to [our services](https://www.notion.so/wiki-scottylabs/Services-2d496192554c801b85c1ee7ecb73a96c), including:
