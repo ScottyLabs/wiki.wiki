@@ -19,10 +19,13 @@ as a [git submodule](https://git-scm.com/docs/git-submodule).
 git submodule add git@github.com:ScottyLabs/secrets-sync-scripts.git scripts/secrets
 ```
 
-
 ### Secret Metadata
 
-Use it to document where the secret come from. One url for each needed secret.  
+Use it to document where the secret come from. One url for each needed secret.
+
+### Note
+
+We are currently migrating to [OpenBao](https://openbao.org/) for our secrets management.
 
 ## VaultWarden
 
