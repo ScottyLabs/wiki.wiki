@@ -19,6 +19,11 @@ as a [git submodule](https://git-scm.com/docs/git-submodule).
 git submodule add git@github.com:ScottyLabs/secrets-sync-scripts.git scripts/secrets
 ```
 
+If you are cloning an existing repo with the git submodule already added, run
+```
+git submodule update --init --recursive --remote
+```
+
 ### Secret Metadata
 
 Use it to document where the secret come from. One url for each needed secret.
