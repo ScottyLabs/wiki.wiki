@@ -11,9 +11,9 @@ by pressing the "Sign in with OIDC Provider" button with Method "oidc". Press "S
 
 Replace tedious copy pasting with a single CLI command!
  
-Set up by running the following command at the root of your project to add the 
+Run the following command at the root of your project to add the 
 [secrets sync scripts repo](https://github.com/ScottyLabs/secrets-sync-scripts)
-as a [git submodule](https://git-scm.com/docs/git-submodule).
+as a [git submodule](https://git-scm.com/docs/git-submodule):
 
 ```git
 git submodule add git@github.com:ScottyLabs/secrets-sync-scripts.git scripts/secrets
