@@ -19,7 +19,8 @@ as a [git submodule](https://git-scm.com/docs/git-submodule).
 git submodule add git@github.com:ScottyLabs/secrets-sync-scripts.git scripts/secrets
 ```
 
-If you are cloning an existing repo with the git submodule already added, run
+If you cloned an existing repo with the git submodule already added, run the following command
+pull the submodule:
 ```
 git submodule update --init --recursive --remote
 ```
