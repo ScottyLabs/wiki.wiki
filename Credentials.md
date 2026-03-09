@@ -35,6 +35,10 @@ Use it to document where the secret come from. One url for each needed secret.
 
 We are currently migrating to [OpenBao](https://openbao.org/) for our secrets management.
 
+## OpenBao
+
+_Coming soon_
+
 ## VaultWarden
 
 Use [VaultWarden](https://vault.scottylabs.org/#/vault?organizationId=3ef62a20-29b9-4a0f-a745-50a8e6dc13ea) for storing login credentials  that need to be accessed by leadership.
