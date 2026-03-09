@@ -37,7 +37,7 @@ We are currently migrating to [OpenBao](https://openbao.org/) for our secrets ma
 
 ## OpenBao
 
-_Coming soon_
+_Coming soon..._
 
 ## VaultWarden
 
